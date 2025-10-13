@@ -1,4 +1,4 @@
-import globe from"../assets/globe2.png"
+import globe from"../assets/globe.png"
 
 export default function Header() {
     return (<>
