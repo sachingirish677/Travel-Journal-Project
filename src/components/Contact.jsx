@@ -16,7 +16,7 @@ export default function Contact(props) {
             
                 <a href="https://www.google.com/maps/place/Japan/@31.6356943,115.7079797,4z/data=!3m1!4b1!4m6!3m5!1s0x34674e0fd77f192f:0xf54275d47c665244!8m2!3d36.204824!4d138.252924!16zL20vMDNfM2Q?entry=ttu&g_ep=EgoyMDI1MTAwNi4wIKXMDSoASAFQAw%3D%3D">View in Maps</a>
                     <h2 className="placename">{ props.phone}</h2>
-                <p className="date">12 Jan,2021-24 Jan,2021</p>
+                    <p className="date">{ props.Contact}</p>
                     <p className="description">Mount Fuji is the tallest mountain in Japan, standing at 3,776 meters (12,380 feet). Mount Fuji is the single most popular tourist site in Japan, for both Japanese and foreign tourists.</p>
                     </div>
             </article>
